@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<body>
+  <input id="ced" placeholder="Escribe 123">
+  <button onclick="buscar()">Buscar</button>
+  <div id="out"></div>
+
+  <script>
+    const datos = {
+      "123": "Nombre: Ana Pérez | Edad: 30 | Estado: Activo"
+    };
+
+    function buscar() {
+      const val = document.getElementById("ced").value.trim();
+      document.getElementById("out").textContent = datos[val] || "No encontrado";
+    }
+  </script>
+</body>
+</html>
